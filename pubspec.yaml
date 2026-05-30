@@ -1,0 +1,36 @@
+name: sql_lite_builder
+description: >-
+  A type-safe, fluent SQL query builder for Flutter and sqflite that enables clean, composable queries without raw SQL strings, offering automatic parameterization and built-in SQL injection protection.
+  
+
+version: 1.0.0
+homepage: https://github.com/Brah-Timo/sql_lite_builder
+repository: https://github.com/Brah-Timo/sql_lite_builder
+issue_tracker: https://github.com/Brah-Timo/sql_lite_builder/issues
+documentation: https://pub.dev/documentation/sql_lite_builder/latest/
+
+topics:
+  - sqlite
+  - database
+  - query-builder
+  - sqflite
+  - type-safe
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  meta: ^1.11.0
+  path: ^1.9.0
+  sqflite: ^2.3.3+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  mocktail: ^1.0.4
+  sqflite_common_ffi: ^2.3.3+1
+  test: ^1.25.0
